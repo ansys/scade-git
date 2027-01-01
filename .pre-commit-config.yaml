@@ -6,21 +6,21 @@ ci:
 repos:
 
 - repo: https://github.com/ansys/pre-commit-hooks
-  rev: v0.5.2
+  rev: fd1d6b0b4baeb08e32d4de0909999576695c0433  # frozen: v0.5.2
   hooks:
   - id: add-license-headers
     args:
     - --start_year=2023
 
 - repo: https://github.com/astral-sh/ruff-pre-commit
-  rev: v0.6.4
+  rev: 03d82ba032f800c7cbbef301ec1e1e25c0ac91b0  # frozen: v0.6.4
   hooks:
   - id: ruff
     args: [--fix]
   - id: ruff-format
 
 - repo: https://github.com/codespell-project/codespell
-  rev: v2.3.0
+  rev: 193cd7d27cd571f79358af09a8fb8997e54f8fff  # frozen: v2.3.0
   hooks:
   - id: codespell
     additional_dependencies:
@@ -34,7 +34,7 @@ repos:
       )$
 
 - repo: https://github.com/pre-commit/pre-commit-hooks
-  rev: v4.6.0
+  rev: 2c9f875913ee60ca25ce70243dc24d5b6415598c  # frozen: v4.6.0
   hooks:
   - id: check-merge-conflict
   - id: debug-statements
@@ -42,12 +42,12 @@ repos:
   - id: trailing-whitespace
 
 - repo: https://github.com/python-jsonschema/check-jsonschema
-  rev: 0.33.2
+  rev: 8050f847db2c6aa169f492b25af90eefd266dde7  # frozen: 0.33.2
   hooks:
   - id: check-github-workflows
 
 - repo: https://github.com/numpy/numpydoc
-  rev: v1.9.0
+  rev: 3db2f68e5a6af0de867f9ec1ea94c6052d1d824f  # frozen: v1.9.0
   hooks:
   - id: numpydoc-validation
     exclude: |
@@ -56,14 +56,14 @@ repos:
       )
 
 - repo: https://github.com/pre-commit-ci/pre-commit-ci-config
-  rev: v1.6.1
+  rev: 500543de231a91e6157db630075d70320709b834  # frozen: v1.6.1
   hooks:
   - id: check-pre-commit-ci-config
 
 # NOTE: Ruff does not check for python code in some parts of the documentation,
 # e.g. python code block, ..., see https://github.com/astral-sh/ruff/issues/8237
 - repo: https://github.com/adamchainz/blacken-docs
-  rev: 1.19.1
+  rev: 0bc601e0cc771b26b206a46d3b298ef951b43c7c  # frozen: 1.19.1
   hooks:
   - id: blacken-docs
     additional_dependencies: [black==25.1.0]
